@@ -1,0 +1,14 @@
+Project Structure 
+text
+xai-opinion-mining/
+├── docker-compose.yml
+├── backend/
+│   ├── Dockerfile
+│   ├── requirements.txt
+│   └── main.py
+└── frontend/
+    ├── Dockerfile
+    ├── package.json
+    └── src/
+        ├── App.jsx
+        └── main.jsx

@@ -1,0 +1,5 @@
+Place the files above into their matching directories.
+Build and launch both services:
+
+bash
+docker compose up --build
